@@ -1,0 +1,18 @@
+{
+  "name": "subscription-manager",
+  "version": "2.0.0",
+  "description": "订阅管理系统 - 基于CloudFlare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "echo 'No build step required for Workers runtime'",
+    "setup": "node scripts/setup-kv-alt.js",
+    "deploy": "npx wrangler deploy"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "subscription-management",
+    "notification",
+    "lunar-calendar"
+  ],
+  "license": "MIT"
+}
